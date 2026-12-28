@@ -6,7 +6,11 @@
 
 **16 years in telecom · 30 years planning DIST · 1st year in trucking**
 
-Today I build software in Noblesville, Indiana. At [DIST CORP](https://github.com/dist), I’m developing THE to bring film, reading, music and software development onto one canvas.
+I’m a **full-stack and embedded systems developer** and an **AI enthusiast** based in Noblesville, Indiana.
+
+I’ve spent years writing machine code and assembly language for Intel and AMD processors. I also build software with C, C++, Clojure, ClojureScript (CLJS), Node.js, Python, and Rust.
+
+At [DIST CORP](https://github.com/dist), I’m developing THE to bring film, reading, music and software development onto one canvas.
 
 <p>
   <a href="https://dist.net/the/"><strong>Try THE</strong></a> &nbsp; · &nbsp;
