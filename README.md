@@ -4,7 +4,7 @@
 
 # Joseph Wyman Moore
 
-I build software in Noblesville, Indiana. In 2014, I wanted four networking tools to fit into one Windows service. These days I’m trying to fit a film, an article and a record player on one canvas.
+I build software in Noblesville, Indiana. In 2014, I wanted four networking tools to fit into one Windows service. Today I’m building THE at [DIST CORP](https://github.com/dist), bringing film, reading, music and software development onto one canvas.
 
 <p>
   <a href="https://dist.net/the/"><strong>Try THE</strong></a> &nbsp; · &nbsp;
@@ -17,9 +17,13 @@ I build software in Noblesville, Indiana. In 2014, I wanted four networking tool
 
 ### [THE · The Human Experience](https://dist.net/the/)
 
-At [DIST CORP](https://github.com/dist), I’m working on an interface that lets you follow a thought without losing your place. [Mark a moment in a film](https://dist.net/the/canvas/), read about the sunset, then jump back to the scene.
+I want to follow a thought without losing my place. [Mark a moment in a film](https://dist.net/the/canvas/), read about the sunset, then jump back to the scene.
 
 One test takes a few seconds. [Turn the lake right side up](https://dist.net/the/reversible/). The title and the opening time should stay exactly where you left them. That small interaction leads to a bigger question about [how software should remember an edit](https://dist.net/the/reversible/storage/).
+
+### THE Rite Table · Live coding
+
+Inspired by Light Table, I’m developing a Clojure workspace for THE. One of my examples draws a stained-glass rose. Change the petal count, run the code and see the pattern change beside the editor.
 
 ### [FLAK.it](https://flak.it/) · Independent video
 
