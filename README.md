@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./somejwm.png" width="100%" alt="SomeJWM • Science, technology, trucking and logistics">
+  <img src="./highway-v06.png" width="100%" alt="somejwm. Parody, science, technology, trucking and logistics. A black semi shares a city highway with flying cars and two pugs.">
 </p>
 
 # Joseph Wyman Moore
 
-I have **16 years of telecom experience** spanning power supply monitoring, municipal Wi-Fi and cable signal leakage detection.
+**16 years in telecom · 30 years planning DIST · 1st year in trucking**
 
 Today I build software in Noblesville, Indiana. At [DIST CORP](https://github.com/dist), I’m developing THE to bring film, reading, music and software development onto one canvas.
 
@@ -31,23 +31,13 @@ Inspired by Light Table, I’m developing a Clojure workspace for THE. One of my
 
 I’m building a place to watch independent broadcasts, shorts and original films. The [codebase](https://github.com/somejwm/flak.it) pairs a JavaScript video site with a TypeScript and Next.js app for creators.
 
-## Telecom field engineering · Indianapolis
+### [MFTD](https://github.com/somejwm/mftd) · Windows networking
 
-### [MFTD](https://github.com/somejwm/mftd) · Relaying leakage readings for the CLI program
-
-**C++ &nbsp; / &nbsp; Windows &nbsp; / &nbsp; 2014–2015 &nbsp; / &nbsp; Four releases**
-
-For our Cumulative Leakage Index (CLI) program, we connected tablets to signal leakage meters. When a meter detected a leak above the FCC limit, MFTD relayed the reading from the tablet to the crew in real time.
-
-I designed MFTD as a general-purpose Windows service. Its socket tunnel and DNS redirection could carry other kinds of data, too. I bundled them with adapter monitoring and a DHCP server based on OpenDHCP. Each component could be switched off or left out of the build.
+I wrote this C++ service in 2014 to relay data between devices. It combines a socket tunnel, DNS redirection, adapter monitoring and a DHCP server based on OpenDHCP. Each component can be switched off or left out of the build.
 
 The [v0.4 executable](https://github.com/somejwm/mftd/releases/tag/v0.4) came in at **935,424 bytes**. I still like that number.
 
 [Source files](https://github.com/somejwm/mftd/tree/master/src) · [Build file](https://github.com/somejwm/mftd/blob/master/Makefile) · [Release history](https://github.com/somejwm/mftd/releases)
-
-### Power supply monitoring · Clojure
-
-In a separate project, I built the front end and back end of a power supply monitoring application. The back end collected readings over SNMP on a private network. A relay on the public network used Active Directory to map users. I also worked on SharePoint integration for our cable operations.
 
 ---
 
