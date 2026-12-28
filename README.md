@@ -4,7 +4,9 @@
 
 # Joseph Wyman Moore
 
-I build software in Noblesville, Indiana. Years ago, my software helped cable crews get readings from the field in real time. Today I’m building THE at [DIST CORP](https://github.com/dist), bringing film, reading, music and software development onto one canvas.
+I have **16 years of telecom experience** spanning power supply monitoring, municipal Wi-Fi and cable signal leakage detection.
+
+Today I build software in Noblesville, Indiana. At [DIST CORP](https://github.com/dist), I’m developing THE to bring film, reading, music and software development onto one canvas.
 
 <p>
   <a href="https://dist.net/the/"><strong>Try THE</strong></a> &nbsp; · &nbsp;
@@ -29,13 +31,13 @@ Inspired by Light Table, I’m developing a Clojure workspace for THE. One of my
 
 I’m building a place to watch independent broadcasts, shorts and original films. The [codebase](https://github.com/somejwm/flak.it) pairs a JavaScript video site with a TypeScript and Next.js app for creators.
 
-## Field engineering · Indianapolis
+## Telecom field engineering · Indianapolis
 
-### [MFTD](https://github.com/somejwm/mftd) · Getting a reading to the crew
+### [MFTD](https://github.com/somejwm/mftd) · Relaying leakage readings for the CLI program
 
 **C++ &nbsp; / &nbsp; Windows &nbsp; / &nbsp; 2014–2015 &nbsp; / &nbsp; Four releases**
 
-In our Cumulative Leakage Index (CLI) collection program, technicians carried tablets connected to cable signal leakage meters. When a meter picked up a leak above the FCC limit, we wanted the crew to know right away. I used MFTD to relay those readings from the tablets so crews could respond quickly.
+For our Cumulative Leakage Index (CLI) program, we connected tablets to signal leakage meters. When a meter detected a leak above the FCC limit, MFTD relayed the reading from the tablet to the crew in real time.
 
 I designed MFTD as a general-purpose Windows service. Its socket tunnel and DNS redirection could carry other kinds of data, too. I bundled them with adapter monitoring and a DHCP server based on OpenDHCP. Each component could be switched off or left out of the build.
 
